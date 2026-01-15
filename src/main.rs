@@ -1,3 +1,4 @@
+mod config;
 mod data_model;
 
 fn main() {
